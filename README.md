@@ -1,4 +1,4 @@
-# Phani Surya Raj Maddala — Minimal Portfolio
+# Phani Surya Raj Maddala — Portfolio
 
 ## Run locally
 1. Install Node.js (LTS).
