@@ -22,6 +22,7 @@ import videosnapImg from './assets/videosnap.jpg';
 const LINKEDIN_URL = '';
 
 const projects = [
+
   {
     num: '01',
     category: 'AI / GENERATIVE AI',
@@ -77,6 +78,18 @@ const projects = [
     imageAlt:
       'Minimalist 3D illustration of a frosted glass camera lens, film frames, and play prism',
     Icon: Globe,
+  }, {
+    num: '01',
+    category: 'GENERATIVE AI',
+    title: 'AI Resume Analyzer',
+    description:
+      'An AI-powered resume analysis platform that evaluates resumes against job descriptions, identifies skill gaps, provides actionable feedback, and helps candidates tailor their resumes for better job alignment.',
+    stack: ['Python', 'Generative AI', 'React', 'AI'],
+    link: 'https://ai-resume-analyzer-embo8qfcq-phanisurya-7.vercel.app/',
+    accent: 'mint',
+    image: agenticImg,
+    imageAlt: 'AI-powered resume analysis application',
+    Icon: BrainCircuit,
   },
 ];
 
