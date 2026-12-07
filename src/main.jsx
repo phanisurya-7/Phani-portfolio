@@ -79,13 +79,13 @@ const projects = [
       'Minimalist 3D illustration of a frosted glass camera lens, film frames, and play prism',
     Icon: Globe,
   }, {
-    num: '01',
+    num: '05',
     category: 'GENERATIVE AI',
-    title: 'AI Resume Analyzer',
+    title: 'ResumeAI',
     description:
       'An AI-powered resume analysis platform that evaluates resumes against job descriptions, identifies skill gaps, provides actionable feedback, and helps candidates tailor their resumes for better job alignment.',
     stack: ['Python', 'Generative AI', 'React', 'AI'],
-    link: 'https://ai-resume-analyzer-embo8qfcq-phanisurya-7.vercel.app/',
+    link: 'https://ai-resume-analyzer-nine-rust-70.vercel.app/',
     accent: 'mint',
     image: agenticImg,
     imageAlt: 'AI-powered resume analysis application',
