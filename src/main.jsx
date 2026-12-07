@@ -94,12 +94,12 @@ const projects = [
 ];
 
 const skillGroups = [
-  { label: 'LANGUAGES', items: 'Python · Java · SQL · JavaScript' },
+  { label: 'LANGUAGES', items: 'Python · SQL · JavaScript' },
   { label: 'BACKEND', items: 'Django · FastAPI · REST APIs' },
   { label: 'FRONTEND', items: 'React · HTML · CSS · Vite' },
   { label: 'DATA & AI', items: 'Machine Learning · Deep Learning · RAG · NLP' },
   { label: 'DATABASES', items: 'MySQL · PostgreSQL' },
-  { label: 'TOOLS', items: 'Git · GitHub · VS Code' },
+  { label: 'TOOLS', items: 'Git · GitHub · VS Code · AntiGravity' },
 ];
 
 const navLinks = [
